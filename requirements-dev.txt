@@ -3,3 +3,5 @@ ruff
 pytest-cov
 fastapi
 pytest-cov
+fastapi
+httpx2
